@@ -1,0 +1,8 @@
+# Built-in procedural cylinder: position, rotation, scale, color.
+type = cylinder
+name = Cylinder
+position = 0, 0, 0
+rotation = 0, 0, 0
+scale = 1, 1, 1
+color = 0.18, 0.55, 0.96
+visible = true

@@ -1,0 +1,35 @@
+/build/
+/out/
+/.vs/
+/.idea/
+*.user
+*.obj
+*.o
+*.exe
+.DS_Store
+
+/build*/
+*.tmp
+*.log
+.env
+.env.*
+*.pem
+*.key
+scenes/.git-preview.scene
+
+# Local scene recovery files and interrupted transaction locks (not team assets).
+scenes/.backups/
+*.save-lock/
+.gameengine-stage-*/
+
+# M0 final: inert kernel-lock files and local conflict preservation.
+*.save-lock
+*.external-conflict.*
+*.working-conflict.*
+build/
+build-*/
+.vs/
+.vscode/
+out/
+*.user
+*.suo

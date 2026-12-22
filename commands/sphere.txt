@@ -1,0 +1,8 @@
+# Built-in UV sphere at origin.
+type = sphere
+name = Sphere
+position = 0, 0, 0
+rotation = 0, 0, 0
+scale = 1, 1, 1
+color = 0.90, 0.60, 0.18
+visible = true

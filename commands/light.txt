@@ -1,0 +1,11 @@
+# Light object (white point light). Use light <name> kind|range|intensity.
+type = light
+name = Light
+light_kind = point
+position = 1.5, 3, 1.5
+rotation = 35, 0, 0
+scale = 1, 1, 1
+color = 1, 0.94, 0.80
+intensity = 4
+range = 14
+visible = true

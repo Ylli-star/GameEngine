@@ -1,0 +1,8 @@
+# XZ plane centered on origin. Scale X/Z to enlarge.
+type = plane
+name = Plane
+position = 0, 0, 0
+rotation = 0, 0, 0
+scale = 10, 1, 10
+color = 0.45, 0.53, 0.62
+visible = true

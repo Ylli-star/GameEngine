@@ -1,0 +1,8 @@
+# Default add cube => origin; duplicates are Cube, Cube (1), Cube (2), ...
+type = cube
+name = Cube
+position = 0, 0, 0
+rotation = 0, 0, 0
+scale = 1, 1, 1
+color = 0.10, 0.47, 0.95
+visible = true
